@@ -1,6 +1,6 @@
 # Why use Office Mac Install Manager?
 
-A grade idea when using Jamf Pro or other MDM solutions on macOS is to provide an easy way for a Mac user to reinstall the apps directly from a Self Service app. It's great when troubleshooting an issue as it allows a one-click reinstall for a standard user of an app that may behave improperly.
+A great idea when using Jamf Pro or other MDM solutions on macOS is to provide an easy way for a Mac user to reinstall the apps directly from a Self Service app. It's great when troubleshooting an issue as it allows a one-click reinstall for a standard user of an app that may behave improperly.
 
 However, it can be a bit cumbersome to manage different the different individual Office apps packages, as they are quite large. In fact, the whole Office package is much smaller than two of the individual app package. And it also means that each time you must update the Office package, you also have to think about re-uploading and changing each individual package for every Office app. From a sysadmin point of view, it can be quite of a mess to manage, as it means a lot more packages to manage (the full Office package is build with seven or eight different apps). 
 
