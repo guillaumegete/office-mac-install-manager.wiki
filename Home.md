@@ -20,7 +20,7 @@ Of course, this also means that when re-installing a single app, the end user wi
 
 # How to use this script?
 
-1. Import the script as a new script in Jamf Pro.
+1. Import [the script](https://github.com/guillaumegete/office-mac-install-manager/blob/0407dd05b37c928b23bffffff87cdf5ca05542a8/Office%20Mac%20Install%20Manager.sh) as a new script in Jamf Pro.
 2. When creating the script, change Parameter 4 label to use this instead:
 Office app Name (Word, Excel, PowerPoint, Outlook, OneDrive,Teams,AutoUpdate)
 3. Import the full Microsoft Office installer PKG file in Jamf Pro.
